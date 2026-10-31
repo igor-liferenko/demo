@@ -1,33 +1,29 @@
 %&17pt
-\font\textF=omu17
-\font\frameF=umranda scaled 2000
-\chardef\A="3D
-\chardef\B="3E
-\chardef\C="3F
-\chardef\D="40
-\output={\shipout
-  \vbox{
-    \vbox to0pt{
-        \frameF
-        \setbox0=\hbox{\A}
-        \setbox2=\hbox{\B}
-        \dimen0=25\wd0 \advance\dimen0 by2\wd2 \advance\dimen0 by-\hsize
-        \setbox4=\hbox{\leaders\hbox{\A\C}\hskip24\wd0}
-        \setbox6=\vbox{\hbox{\B}\nointerlineskip\hbox{\D}}
-        \setbox8=\vbox{\hbox{\D}\nointerlineskip\hbox{\B}}
-        \kern-1.6cm
-        \hbox{\kern-.5\dimen0\kern\wd2\copy4 \A}
-        \nointerlineskip
-        \vbox{\leaders\hbox{\kern-.5\dimen0\box6\hskip25\wd0\box8}\vskip34\ht2}
-        \nointerlineskip
-        \hbox{\kern-.5\dimen0 \B\hskip25\wd0 \D}
-        \nointerlineskip
-        \hbox{\kern-.5\dimen0\kern\wd2 \C\copy4}
-        \vss}
-    \nointerlineskip
-    \kern.5cm
-    \pagebody}}
-\textF
+\nopagenumbers
+\topglue 0pt
+\vbox to0pt{
+  \font\frameF=umranda scaled 2000 \frameF
+  \chardef\A="3D
+  \chardef\B="3E
+  \chardef\C="3F
+  \chardef\D="40
+  \setbox0=\hbox{\A}
+  \setbox2=\hbox{\B}
+  \dimen0=25\wd0 \advance\dimen0 by2\wd2 \advance\dimen0 by-\hsize
+  \setbox4=\hbox{\leaders\hbox{\A\C}\hskip24\wd0}
+  \setbox6=\vbox{\hbox{\B}\nointerlineskip\hbox{\D}}
+  \setbox8=\vbox{\hbox{\D}\nointerlineskip\hbox{\B}}
+  \kern-1.6cm
+  \hbox{\kern-.5\dimen0\kern\wd2\copy4 \A}
+  \nointerlineskip
+  \vbox{\leaders\hbox{\kern-.5\dimen0\box6\hskip25\wd0\box8}\vskip34\ht2}
+  \nointerlineskip
+  \hbox{\kern-.5\dimen0 \B\hskip25\wd0 \D}
+  \nointerlineskip
+  \hbox{\kern-.5\dimen0\kern\wd2 \C\copy4}
+  \vss}
+\kern4mm
+\font\textF=omu17 \textF
 \parindent=15pt
 \parskip=0pt
 \def\par{\leavevmode\endgraf} \obeylines \let\par=\endgraf %
